@@ -14,14 +14,14 @@ import cuentas.CCuenta;
  */
 public class Main {
      public static void main(String[] args) {
- CCuenta cuenta1;
+ CCuenta cuenta2;
  double saldoActual;
- cuenta1 = new CCuenta("Antonio López","1000-2365-85-1230456789",2500,0);
- saldoActual = cuenta1.estado();
+ cuenta2 = new CCuenta("Antonio López","1000-2365-85-1230456789",2500,0);
+ saldoActual = cuenta2.estado();
  System.out.println("El saldo actual es "+ saldoActual );
-        operaciones(cuenta1);
+        operaciones(cuenta2);
 
- saldoActual = cuenta1.estado();
+ saldoActual = cuenta2.estado();
  System.out.println("El saldo actual es "+ saldoActual );
  }
 
